@@ -1,0 +1,56 @@
+/*espaçamento entre os elementos*/
+*{
+    padding: 20px;
+}
+body{
+    background: #4eb3e1;
+}
+p{
+    color:#051d6b
+}
+/*seletor para agrupmento*/
+h1,h2,h3{
+    color: rgb(169, 11, 11);
+}
+/* seletor de classe*/
+.center{
+    text-align: center;
+}
+
+.vermelho{
+    color: red;
+}/*seletor de classe e apenas na tag que escolher no caso a tag"p"*/
+p.verde{
+    color: green;
+}
+/*seletores de evento ou pseudo-classes*/
+h1:hover{
+    background-color: yellow;
+}
+/*link não visitado ficara vermelho*/
+a:link{
+    color: red;
+}
+/*link visitado ficara verde*/
+a:visited{
+    color: green;
+}
+/*passar o mouse em cima do link ficara azul*/
+a:hover{
+    color: blue;
+}
+/* seletores combinados ou descendentes*/
+/* div p{
+    background-color: yellow;
+} */
+ /*seletores filhos*/
+div > p{
+    background-color: yellow;
+}
+/*seletor id*/
+#capitulo1{
+    color: red
+}
+#capitulo2{
+    color: green
+}
